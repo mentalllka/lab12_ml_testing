@@ -1,0 +1,148 @@
+{
+  "timestamp": "2026-12-25T20:55:42.033868",
+  "monitoring_period": 17,
+  "average_accuracy": 0.8173529411764706,
+  "max_feature_drift": 0.109,
+  "total_alerts": 1,
+  "stability_score": 0.5405294117647059,
+  "monitoring_data": [
+    {
+      "timestamp": "2026-12-23T20:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.805,
+      "churn_rate": 0.505,
+      "feature_drift": 0.06733333333333334,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-23T23:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.795,
+      "churn_rate": 0.46,
+      "feature_drift": 0.06533333333333333,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-24T02:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.785,
+      "churn_rate": 0.45,
+      "feature_drift": 0.07633333333333334,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-24T05:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.82,
+      "churn_rate": 0.515,
+      "feature_drift": 0.109,
+      "alerts": [
+        "Высокий дрифт фич: 0.109"
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T08:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.815,
+      "churn_rate": 0.5,
+      "feature_drift": 0.07233333333333335,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-24T11:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.795,
+      "churn_rate": 0.465,
+      "feature_drift": 0.07633333333333334,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-24T14:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.8,
+      "churn_rate": 0.495,
+      "feature_drift": 0.08900000000000001,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-24T17:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.81,
+      "churn_rate": 0.455,
+      "feature_drift": 0.05466666666666667,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-24T20:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.78,
+      "churn_rate": 0.495,
+      "feature_drift": 0.05266666666666667,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-24T23:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.885,
+      "churn_rate": 0.45,
+      "feature_drift": 0.07,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-25T02:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.815,
+      "churn_rate": 0.495,
+      "feature_drift": 0.05833333333333333,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-25T05:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.795,
+      "churn_rate": 0.415,
+      "feature_drift": 0.07666666666666666,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-25T08:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.855,
+      "churn_rate": 0.54,
+      "feature_drift": 0.084,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-25T11:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.835,
+      "churn_rate": 0.47,
+      "feature_drift": 0.07533333333333334,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-25T14:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.845,
+      "churn_rate": 0.51,
+      "feature_drift": 0.08866666666666667,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-25T17:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.82,
+      "churn_rate": 0.5,
+      "feature_drift": 0.07866666666666668,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-12-25T20:55:38.783762",
+      "data_size": 200,
+      "accuracy": 0.84,
+      "churn_rate": 0.49,
+      "feature_drift": 0.06633333333333334,
+      "alerts": []
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "timestamp": "2026-12-25T20:55:38.759209",
+  "total_tests": 14,
+  "passed_tests": 14,
+  "success_rate": 100.0,
+  "test_details": [
+    {
+      "test_name": "DATA_COMPLETENESS",
+      "description": "Проверка обязательных колонок",
+      "success": true,
+      "details": null,
+      "timestamp": "2026-12-25T20:55:36.580335"
+    },
+    {
+      "test_name": "MISSING_VALUES",
+      "description": "Проверка пропущенных значений",
+      "success": true,
+      "details": null,
+      "timestamp": "2026-12-25T20:55:36.581269"
+    },
+    {
+      "test_name": "OUTLIERS",
+      "description": "Проверка выбросов",
+      "success": true,
+      "details": null,
+      "timestamp": "2026-12-25T20:55:36.591409"
+    },
+    {
+      "test_name": "TARGET_DISTRIBUTION",
+      "description": "Проверка распределения целевой переменной",
+      "success": true,
+      "details": "Распределение: {0: 0.522, 1: 0.478}",
+      "timestamp": "2026-12-25T20:55:36.591886"
+    },
+    {
+      "test_name": "MODEL_ACCURACY",
+      "description": "Проверка точности модели",
+      "success": true,
+      "details": "Accuracy: 0.770",
+      "timestamp": "2026-12-25T20:55:36.599907"
+    },
+    {
+      "test_name": "MODEL_PRECISION",
+      "description": "Проверка precision модели",
+      "success": true,
+      "details": "Precision: 0.791",
+      "timestamp": "2026-12-25T20:55:36.599932"
+    },
+    {
+      "test_name": "MODEL_RECALL",
+      "description": "Проверка recall модели",
+      "success": true,
+      "details": "Recall: 0.708",
+      "timestamp": "2026-12-25T20:55:36.599936"
+    },
+    {
+      "test_name": "MODEL_F1",
+      "description": "Проверка F1-score модели",
+      "success": true,
+      "details": "F1-score: 0.747",
+      "timestamp": "2026-12-25T20:55:36.599940"
+    },
+    {
+      "test_name": "MODEL_FAIRNESS_AGE",
+      "description": "Проверка справедливости по возрасту",
+      "success": true,
+      "details": "Разница в предсказаниях: 0.063",
+      "timestamp": "2026-12-25T20:55:36.604303"
+    },
+    {
+      "test_name": "API_HEALTH",
+      "description": "Проверка health check API",
+      "success": true,
+      "details": null,
+      "timestamp": "2026-12-25T20:55:36.609830"
+    },
+    {
+      "test_name": "API_PREDICTION",
+      "description": "Проверка предсказания через API",
+      "success": true,
+      "details": "Предсказание: [{'customer_id': 'API_TEST_001', 'prediction': 0, 'probability': 0.12677575324851947}]",
+      "timestamp": "2026-12-25T20:55:36.628253"
+    },
+    {
+      "test_name": "API_BATCH_PREDICTION",
+      "description": "Проверка батчевого предсказания через API",
+      "success": true,
+      "details": "Обработано: 2 клиентов",
+      "timestamp": "2026-12-25T20:55:36.649418"
+    },
+    {
+      "test_name": "API_MODEL_INFO",
+      "description": "Данные о модели",
+      "success": true,
+      "details": null,
+      "timestamp": "2026-12-25T20:55:36.669305"
+    },
+    {
+      "test_name": "DATA_DRIFT",
+      "description": "Доля признаков с дрейфом меньше 30%",
+      "success": true,
+      "details": "The drift is detected for 15.4% features (2 out of 13). The test threshold is lt=0.3",
+      "timestamp": "2026-12-25T20:55:38.755022"
+    }
+  ]
+}
